@@ -1,0 +1,4 @@
+{"model":"EX530v(EU)","changes":[
+  {"path":"DslCpeConfig.Device.WiFi.Radio[1].Channel","expect":"6","value":"11"},
+  {"path":"DslCpeConfig.Device.DHCPv4.Server.Pool[1].LeaseTime","expect":"86400","value":"43200"}
+]}

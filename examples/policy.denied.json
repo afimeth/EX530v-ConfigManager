@@ -1,0 +1,3 @@
+{"model":"EX530v(EU)","changes":[
+  {"path":"DslCpeConfig.Device.WiFi.SSID[1].X_TP_PreSharedKey","expect":"CHANGE_ME","value":"other"}
+]}

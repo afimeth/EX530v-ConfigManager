@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<DslCpeConfig>
+  <Device>
+    <DeviceInfo>
+      <SerialNumber val=0000000000 />
+    </DeviceInfo>
+    <WiFi>
+      <Radio instance=1 >
+        <Channel val=6 />
+        <TransmitPower val=100 />
+      </Radio>
+      <SSID instance=1 >
+        <SSID val="ExampleNet" />
+        <X_TP_PreSharedKey val="CHANGE_ME" />
+      </SSID>
+    </WiFi>
+    <DHCPv4>
+      <Server>
+        <Pool instance=1 >
+          <LeaseTime val=86400 />
+        </Pool>
+      </Server>
+    </DHCPv4>
+  </Device>
+</DslCpeConfig>
